@@ -1,0 +1,7 @@
+{
+  "name": "Arabic Lexicon Builder",
+  "description": "A sophisticated CRUD application for learning Arabic, featuring bilingual entry management, AI-powered linguistic insights, and a beautiful responsive interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
